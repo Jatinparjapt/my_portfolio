@@ -9,7 +9,7 @@ import Script from "next/script"; // ✅ Import Script from next
 
 export default function App({ Component, pageProps }) {
   const router = useRouter();
-
+// jsofsdf
   // ✅ Google Analytics: track route changes
   useEffect(() => {
     const handleRouteChange = (url) => {
